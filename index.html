@@ -1005,7 +1005,7 @@ input{font-family:inherit}
           <button class="clear-data-btn" id="clearDataBtn">清空全部数据</button>
           <div class="clear-data-tip">仅清空点单与账单记录，菜单配置保留</div>
         </div>
-        <div class="app-ver">版本 2026.12.25 · 手机如仍显示旧版，请刷新或重新部署</div>
+        <div class="app-ver">版本 2026.12.26 · 手机如仍显示旧版，请刷新或重新部署</div>
       </div>
       <div class="cloud-card" id="cloudCard">
         <div class="cloud-head" id="cloudHead" role="button" tabindex="0" aria-expanded="false" aria-controls="cloudBody">
@@ -3794,6 +3794,7 @@ function route(){
     initSummaryPeriod();
     renderSummaryPage();
     autoSyncSummary();
+  }else if(h==='dish'){
     $('view-order').classList.remove('active');
     $('view-bill').classList.remove('active');
     $('view-admin').classList.remove('active');
